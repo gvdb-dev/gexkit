@@ -5,7 +5,7 @@ Options gamma exposure (GEX) and dealer positioning levels as plain Python funct
 No database, no API client, no framework. You bring an options chain (strike, type, open interest, gamma, delta); you get numbers back.
 
 ```bash
-pip install gexkit
+pip install git+https://github.com/gvdb-dev/gexkit
 ```
 
 ```python
