@@ -1,11 +1,13 @@
 # gexkit
 
+[![PyPI](https://img.shields.io/pypi/v/gexkit)](https://pypi.org/project/gexkit/)
+
 Options gamma exposure (GEX) and dealer positioning levels as plain Python functions: gamma walls, the gamma flip, gamma max pain, pin zones and the gamma regime. Also included: options flow side classification, OCC symbol handling, and vectorised Black-Scholes with discrete dividends.
 
 No database, no API client, no framework. You bring an options chain (strike, type, open interest, gamma, delta); you get numbers back.
 
 ```bash
-pip install git+https://github.com/gvdb-dev/gexkit
+pip install gexkit
 ```
 
 ```python
