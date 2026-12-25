@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gexkit"
-version = "0.1.1"
+version = "0.1.2"
 description = "Options gamma exposure (GEX), gamma walls, gamma flip, pin zones, options flow side classification and vectorised Black-Scholes, as plain Python functions."
 readme = "README.md"
 license = "Apache-2.0"

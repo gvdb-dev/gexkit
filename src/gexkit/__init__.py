@@ -9,4 +9,4 @@ Modules:
     levels     gamma walls, gamma flip, gamma max pain, pin zones, gamma regime
     flow       OPRA condition codes, NBBO side, tick test, bought / sold labels
 """
-__version__ = '0.1.1'
+__version__ = '0.1.2'
