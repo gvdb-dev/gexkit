@@ -102,4 +102,11 @@ pytest
 
 Apache 2.0. If you redistribute this or build on it, keep the [NOTICE](NOTICE) file with it.
 
-Pairs well with [polygon-flatfiles](https://github.com/gvdb-dev/polygon-flatfiles), which turns Polygon's options and stock flat files into Parquet.
+## Related
+
+- [polygon-flatfiles](https://github.com/gvdb-dev/polygon-flatfiles): Polygon's options and stock flat files to Parquet
+- [gex-mcp](https://github.com/gvdb-dev/gex-mcp): these levels for AI assistants, from your own Polygon key
+- [releaselag](https://github.com/gvdb-dev/releaselag): when US macro numbers were really public
+- [MarketBell](https://gvdb.dev/apps/marketbell/): a free Mac menu bar app that counts down to each market's open and close
+
+More open source from gvdb: [gvdb.dev/open-source](https://gvdb.dev/open-source/).
